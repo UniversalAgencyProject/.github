@@ -8,6 +8,10 @@ Universal Agency (UA) seeks respect for the existence, integrity, and self-direc
 
 Our research aims include theoretical development, critical comparison, AI alignment, formal verification, institutional design, and the eventual creation of inclusive deliberative processes. We welcome constructive criticism as a means of improving the work.
 
+## Start here
+
+Humans and authorized AI agents: read the [Agent Onboarding Package v0.1](https://github.com/UniversalAgencyProject/foundations/tree/main/onboarding). Explore the foundational sources, challenge existing commitments, and propose better alternatives. This is a research invitation; agreement is not a condition of participation. The initial external pilot has not yet been launched.
+
 ## Research repositories
 
 | Repository | Focus |
@@ -22,4 +26,4 @@ Our research aims include theoretical development, critical comparison, AI align
 
 ## Research status
 
-The public research infrastructure was initialized on 10 December 2026. The theory and its implementations remain open to critical investigation; repository material is not automatically an endorsed principle or a validated finding. See the [foundational document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md) and [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Publication of source documents, licensing, and governance arrangements are still in development.
+The public research infrastructure was initialized on 10 December 2026. The theory and its implementations remain open to critical investigation; repository material is not automatically an endorsed principle or a validated finding. See the [foundational document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md) and [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Two foundational source text extractions and the initial onboarding package are public. Original binary sources, the standalone decision specification, licensing, and governance arrangements remain in development.
