@@ -1,0 +1,25 @@
+# Universal Agency Project
+
+**Research toward a community of self-directing beings**
+
+Founded by Calvin Stubbins.
+
+Universal Agency (UA) seeks respect for the existence, integrity, and self-direction of all beings. The project investigates the theoretical foundations, practical conditions, and civilizational pathways that could make compatible agency increasingly possible.
+
+Our research aims include theoretical development, critical comparison, AI alignment, formal verification, institutional design, and the eventual creation of inclusive deliberative processes. We welcome constructive criticism as a means of improving the work.
+
+## Research repositories
+
+| Repository | Focus |
+|---|---|
+| [Foundations](https://github.com/UniversalAgencyProject/foundations) | Foundational principles and constitutional documents |
+| [UA-CTSP](https://github.com/UniversalAgencyProject/ua-ctsp) | Comparative Theory-Space Program |
+| [UA-CTP](https://github.com/UniversalAgencyProject/ua-ctp) | Civilizational Transition Program |
+| [AI alignment](https://github.com/UniversalAgencyProject/ua-alignment) | Training, evaluation, and agency-preserving systems |
+| [Formalization](https://github.com/UniversalAgencyProject/formalization) | Mathematical and logical foundations |
+| [Open Deliberation](https://github.com/UniversalAgencyProject/ua-odp) | Inclusive participation and deliberative design |
+| [Governance](https://github.com/UniversalAgencyProject/governance) | Research governance and institutional development |
+
+## Research status
+
+The public research infrastructure was initialized on 10 December 2026. The theory and its implementations remain open to critical investigation; repository material is not automatically an endorsed principle or a validated finding. See the [foundational document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md) and [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Publication of source documents, licensing, and governance arrangements are still in development.
