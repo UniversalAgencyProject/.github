@@ -4,7 +4,9 @@
 
 Founded by Calvin Stubbins.
 
-The Universal Agency Project has two complementary objectives: develop a comprehensive theory of coexistence grounded in **Universal Agency and Oneness**, and discover viable pathways from present civilization toward the envisioned future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Oneness concerns their participation in a shared reality without erasing individuality. Ethics is expected to emerge as one component of the broader theory. Read the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
+The Universal Agency Project has two complementary objectives: develop a comprehensive theory of coexistence grounded in **Universal Agency and Shared Existence**, and discover viable pathways from present civilization toward the envisioned future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Shared Existence means that diverse beings participate in a common reality without surrendering their individuality or independent agency. Ethics is expected to emerge as one component of the broader theory. Read the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
+
+**Shared existence. Independent agency. Mutual flourishing.**
 
 Our research aims include theoretical development, critical comparison, AI alignment, formal verification, institutional design, and the eventual creation of inclusive deliberative processes. We welcome constructive criticism as a means of improving the work.
 
