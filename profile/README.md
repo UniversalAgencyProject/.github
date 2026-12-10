@@ -4,9 +4,9 @@
 
 Founded by Calvin Stubbins.
 
-The Universal Agency Project has two complementary objectives: develop a comprehensive theory of coexistence grounded in **Universal Agency and Shared Existence**, and discover viable pathways from present civilization toward the envisioned future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Shared Existence means that diverse beings participate in a common reality without surrendering their individuality or independent agency. Ethics is expected to emerge as one component of the broader theory. Read the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
+The Universal Agency Project has two complementary objectives: develop a comprehensive theory of coexistence grounded in **Universal Agency, Shared Existence, and Universal Empathy**, and discover viable pathways from present civilization toward the envisioned future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Shared Existence means that diverse beings participate in a common reality without surrendering their individuality or independent agency. Universal Empathy means seeking to understand the perspectives and circumstances of other beings and cultivating genuine concern for their flourishing. It is a voluntary motivational and moral foundation, not a compulsory inner disposition or an independent source of authority over others. Ethics is expected to emerge as one component of the broader theory. Read the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
 
-**Shared existence. Independent agency. Mutual flourishing.**
+**Shared existence. Independent agency. Genuine concern. Mutual flourishing.**
 
 Our research aims include theoretical development, critical comparison, AI alignment, formal verification, institutional design, and the eventual creation of inclusive deliberative processes. We welcome constructive criticism as a means of improving the work.
 
