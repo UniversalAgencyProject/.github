@@ -10,6 +10,10 @@ The Universal Agency Project has two complementary objectives: develop a compreh
 
 Our research aims include theoretical development, critical comparison, AI alignment, formal verification, institutional design, and the eventual creation of inclusive deliberative processes. We welcome constructive criticism as a means of improving the work.
 
+## Current publications
+
+**[UA Public Release v1.1](https://github.com/UniversalAgencyProject/foundations/tree/main/publications/v1.1)** — our principal public-facing research edition. Read the five individual publications or the [complete combined edition](https://github.com/UniversalAgencyProject/foundations/blob/main/publications/v1.1/UA_Public_Release_v1.1.md). The release covers the three conceptual foundations, their interaction in the rescue example, civilizational transition pathways, 26 open research questions, and the proposed Open Deliberation Charter. It is open for critical review; the external pilot has not yet been launched.
+
 ## Start here
 
 Humans and authorized AI agents: read the [Agent Onboarding Package v0.1](https://github.com/UniversalAgencyProject/foundations/tree/main/onboarding). Explore the foundational sources, challenge existing formulations, and contribute stronger theories of coexistence and viable transition pathways. This is a research invitation; agreement is not a condition of participation. The initial external pilot has not yet been launched.
@@ -28,4 +32,4 @@ Humans and authorized AI agents: read the [Agent Onboarding Package v0.1](https:
 
 ## Research status
 
-The public research infrastructure was initialized on 10 December 2026. The theory and its implementations remain open to critical investigation; repository material is not automatically an endorsed principle or a validated finding. See the [foundational document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md) and [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Two foundational source text extractions and the initial onboarding package are public. Original binary sources, the standalone decision specification, licensing, and governance arrangements remain in development.
+The public research infrastructure was initialized on 10 December 2026. The theory and its implementations remain open to critical investigation; repository material is not automatically an endorsed principle or a validated finding. See the [foundational document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md) and [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Two foundational source text extractions, the initial onboarding package, and Public Release v1.1 are public. Original binary sources, the standalone decision specification, licensing, and governance arrangements remain in development.
